@@ -1,0 +1,15 @@
+﻿<Solution>
+  <Project Path="CoreASM.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="SettingsASM.csproj" />
+  <Project Path="LevelASM.csproj" />
+  <Project Path="UIASM.csproj" />
+  <Project Path="LocalizationASM.csproj" />
+  <Project Path="SavesASM.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="BootASM.csproj" />
+  <Project Path="ConfigsASM.csproj" />
+  <Project Path="AudioASM.csproj" />
+  <Project Path="InputASM.csproj" />
+  <Project Path="CDNASM.csproj" />
+</Solution>
