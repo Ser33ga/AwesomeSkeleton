@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 662342e206d67e6469dfd2fac83b657e, type: 3}
+  m_Name: SettingsDataUI
+  m_EditorClassIdentifier: UIASM::SettingsDataUI
+  settingsElUIs:
+  - name:
+      m_TableReference:
+        m_TableCollectionName: GUID:4ff4834d009fede418731a062fb2a6b0
+      m_TableEntryReference:
+        m_KeyId: 8251379712
+        m_Key: 
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    description:
+      m_TableReference:
+        m_TableCollectionName: GUID:4ff4834d009fede418731a062fb2a6b0
+      m_TableEntryReference:
+        m_KeyId: 8251379712
+        m_Key: 
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+    interactiveElementType: 0
+    dataBindingPath: MasterVolume
+    rootElement: {fileID: 0}
+    Slider:
+      Min: -100
+      Max: 100
+      Step: 10
+    Enum:
+      variants: []
+    inputOptions:
+      action:
+        m_Name: Action
+        m_Type: 0
+        m_ExpectedControlType: 
+        m_Id: 5c5304f3-f859-4378-84a3-a530bc8a1dbf
+        m_Processors: 
+        m_Interactions: 
+        m_SingletonActionBindings: []
+        m_Flags: 0
+  references:
+    version: 2
+    RefIds: []

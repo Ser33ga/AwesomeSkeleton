@@ -1,0 +1,31 @@
+{
+    "name": "BootASM",
+    "rootNamespace": "",
+    "references": [
+        "GUID:10a23b7027647c842ae499fbae149779",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:b0214a6008ed146ff8f122a6a9c2f6cc",
+        "GUID:c9f9403939553164092d12b52a5cd8fd",
+        "GUID:b4964355e1a84a04ab4d300b94a6ad73",
+        "GUID:94968e29039fbb940903c7875f9ae3b9",
+        "GUID:d76a5ecce0deca046b2bcb2ea225b576",
+        "GUID:73aca18c062e77647888e7975049580e",
+        "GUID:75469ad4d38634e559750d17036d5f7c",
+        "GUID:59a139520231f334485fede9fd9ddfa9",
+        "GUID:593a5b492d29ac6448b1ebf7f035ef33",
+        "GUID:9e24947de15b9834991c9d8411ea37cf",
+        "GUID:84651a3751eca9349aac36a66bba901b",
+        "GUID:7331b611e9df7454b986d8f50d309d24",
+        "GUID:5baffc0aae787154e89d5b48e185d141",
+        "GUID:d79ce9f509489b7458e1ccd65acfc7de"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

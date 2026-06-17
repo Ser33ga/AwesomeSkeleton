@@ -1,0 +1,21 @@
+{
+    "levels":
+    {
+        "levelsData": [
+        {
+            "id":1,
+            "score":0,
+            "isCompleted":false,
+            "isOpened":true,
+            "sceneLevelName":"testscene"
+        },
+        {
+            "id":2,
+            "score":0,
+            "isCompleted":false,
+            "isOpened":false,
+            "sceneLevelName":"testscene"
+        }
+        ]
+    }
+}

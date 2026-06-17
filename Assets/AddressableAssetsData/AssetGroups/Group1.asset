@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Group1
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Group1
+  m_GUID: 468602b681b41dc4d9f8950ec3150655
+  m_SerializeEntries:
+  - m_GUID: f723fc5b9d8206446a8ecceb50654d06
+    m_Address: Assets/Game/AdressablesOBJ/TestModels
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - external
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: b637ac123f6f7734cb3b307255ee61b3, type: 2}
+  m_SchemaSet:
+    m_Schemas: []

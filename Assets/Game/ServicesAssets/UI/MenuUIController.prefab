@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7513114968261959771
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6249902682053266151}
+  - component: {fileID: 5453268493195635099}
+  m_Layer: 0
+  m_Name: MenuUIController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6249902682053266151
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7513114968261959771}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5453268493195635099
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7513114968261959771}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93d18297029e4f942b3aa9cb6bb5a507, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UIASM::MenuUIController
+  rootDocument: {fileID: 0}
+  LevelUIAsset: {fileID: 9197481963319205126, guid: 5bcd5233a867b3e47a9184891a66dd8c, type: 3}
+  LevelUIAssetClosed: {fileID: 9197481963319205126, guid: 5133023bd766da24d9e5698528edd2e9, type: 3}
+  LevelUIAssetFull: {fileID: 9197481963319205126, guid: 351a43c815e1e144ab2d335f09f901a3, type: 3}
+  settingsStringElement: {fileID: 9197481963319205126, guid: dc5e8d1cc5638704bb3a5345ba6732e6, type: 3}
+  settingsSlider: {fileID: 9197481963319205126, guid: 8bb2e5c06f3cdc44cbd815dc1e6ee99b, type: 3}
+  settingsToggle: {fileID: 9197481963319205126, guid: 0928a163d768fd04b9aab3276f36ae78, type: 3}
+  settingsEnum: {fileID: 9197481963319205126, guid: 3a81682b4167c514bad26d677a237715, type: 3}
+  settingsInputBinding: {fileID: 9197481963319205126, guid: 13525d2843546cd48ae225b4e6b64fdd, type: 3}
+  settingsDataUI: {fileID: 11400000, guid: 74d5e1abd23a5754a887c3caa6e6e887, type: 2}

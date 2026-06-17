@@ -1,0 +1,15 @@
+{
+    "MainSettings" :
+    {
+            "_idSaveObj": "MainSettings",
+            "_idSaveGroupObj": "Settings",
+            "targetFrameRate": 60,
+            "verticalSynchronisationOn": true,
+            "resolution": "_1920x1080",
+            "screenMode": "FullScreenWindow",
+            "masterVolume": 1.0,
+            "musicVolume": 0.8,
+            "SFXVolume": 0.9
+        
+    }
+}

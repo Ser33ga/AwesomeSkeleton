@@ -1,0 +1,12 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="ChooseLVL" src="project://database/Assets/Game/ServicesAssets/UI/ChooseLVL.uxml?fileID=9197481963319205126&amp;guid=479bf445861736145b8170f79dc40b64&amp;type=3#ChooseLVL"/>
+    <ui:Template name="LeaveGame" src="project://database/Assets/Game/ServicesAssets/UI/LeaveGame.uxml?fileID=9197481963319205126&amp;guid=baa3ddb78ed7bfe4d9acf970331f7ddb&amp;type=3#LeaveGame"/>
+    <ui:Template name="LevelFullView" src="project://database/Assets/Game/ServicesAssets/UI/LevelFullView.uxml?fileID=9197481963319205126&amp;guid=351a43c815e1e144ab2d335f09f901a3&amp;type=3#LevelFullView"/>
+    <ui:Template name="MainMenu" src="project://database/Assets/Game/ServicesAssets/UI/MainMenu.uxml?fileID=9197481963319205126&amp;guid=dd12f9ac643e26840a0a0fa254de26b8&amp;type=3#MainMenu"/>
+    <ui:Template name="SettingsMenu" src="project://database/Assets/Game/ServicesAssets/UI/SettingsMenu.uxml?fileID=9197481963319205126&amp;guid=83330e4bcb7fa83488ec303b8adb3853&amp;type=3#SettingsMenu"/>
+    <ui:Instance template="SettingsMenu" name="SettingsMenu" binding-path="SettingsMenu" style="visibility: visible; display: none;"/>
+    <ui:Instance template="MainMenu" name="MainMenu" binding-path="MainMenu" style="opacity: 1; visibility: visible; display: none;"/>
+    <ui:Instance template="LeaveGame" name="LeaveGameMenu" binding-path="LeaveGameMenu" style="visibility: visible; display: none;"/>
+    <ui:Instance template="ChooseLVL" name="ChooseLVLMenu" binding-path="ChooseLVLMenu" style="overflow: visible; visibility: visible; display: none;"/>
+    <ui:Instance template="LevelFullView" name="LevelFullView" style="display: none;"/>
+</ui:UXML>

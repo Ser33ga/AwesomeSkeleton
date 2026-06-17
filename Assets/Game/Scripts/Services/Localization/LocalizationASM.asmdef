@@ -1,0 +1,18 @@
+{
+    "name": "LocalizationASM",
+    "rootNamespace": "",
+    "references": [
+        "GUID:b0214a6008ed146ff8f122a6a9c2f6cc",
+        "GUID:eec0964c48f6f4e40bc3ec2257ccf8c5",
+        "GUID:b4964355e1a84a04ab4d300b94a6ad73"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

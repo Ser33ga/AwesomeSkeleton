@@ -1,0 +1,7 @@
+{
+    "jsonDefaultSaveGroupsPathes": {
+        "ExampleDefaultSave.json":"FirstStart/Configs/ExampleDefaultSave",
+        "ExampleLevelsDataSave.json":"FirstStart/Configs/ExampleLevelsDataSave",
+        "SettingsDefault.json":"FirstStart/Configs/SettingsDefault"
+    }
+}

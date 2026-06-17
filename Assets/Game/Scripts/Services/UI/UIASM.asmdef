@@ -1,0 +1,24 @@
+{
+    "name": "UIASM",
+    "rootNamespace": "",
+    "references": [
+        "GUID:b0214a6008ed146ff8f122a6a9c2f6cc",
+        "GUID:5baffc0aae787154e89d5b48e185d141",
+        "GUID:b4964355e1a84a04ab4d300b94a6ad73",
+        "GUID:eec0964c48f6f4e40bc3ec2257ccf8c5",
+        "GUID:10a23b7027647c842ae499fbae149779",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:94968e29039fbb940903c7875f9ae3b9",
+        "GUID:59a139520231f334485fede9fd9ddfa9",
+        "GUID:75469ad4d38634e559750d17036d5f7c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
